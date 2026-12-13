@@ -74,4 +74,4 @@ I'm actively seeking **placement, internship, and graduate opportunities** in so
 
 📧 testimonyokegbe@gmail.com
 
-<p align="center"><i>Building and learning everyday.</i></p>
+<p align="center"><i>Build.Learn.Grow</i></p>
