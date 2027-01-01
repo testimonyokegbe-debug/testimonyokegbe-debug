@@ -41,6 +41,10 @@ https://learn-study-assistant.vercel.app/
 
 Learn is an AI-powered student productivity platform designed to bring essential study tools into one application. The platform combines an AI chat assistant with practical academic tools, allowing students to ask questions, organize notes, read PDF materials, and perform calculations without switching between different applications.
 
+Local Space-https://local-space.vercel.app/</br>
+Your Business. Your Space. One Marketplace.
+A marketplace where Nigerian Local businesses sell products and take service bookings, without building their own website. Just create your own buiness space and you are all set to go.
+
 <p> Other Projects
 Earlier frontend projects
 Smaller JavaScript/React projects
